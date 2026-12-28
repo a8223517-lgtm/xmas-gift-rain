@@ -3,17 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<title>圣诞礼物雨 · 摇一摇赢好礼</title>
+<title>2027 元旦烟花 · 放烟花掉好礼</title>
 <style>
 :root{
-  --green:#0E5C3B; --green-d:#083F29; --green-l:#1E8A5A;
-  --red:#C62828; --red-l:#E53935; --gold:#F4B740; --cream:#FFF8EC;
+  --green:#244684; --green-d:#142B56; --green-l:#4A7AD6;
+  --red:#D92B3A; --red-l:#F04E46; --gold:#FFD36E; --cream:#FFF8EC;
   --navy:#0C2340; --ink:#1F2A24; --mut:#6B7B72; --line:#E3EBE6;
-  --bg1:#0B4A31; --bg2:#08321F; --card:#FFFFFF; --soft:#F3F8F5;
-  --shadow:0 10px 30px rgba(4,40,24,.18);
+  --bg1:#0D1C3D; --bg2:#060D22; --card:#FFFFFF; --soft:#F3F6FC;
+  --shadow:0 10px 30px rgba(4,16,48,.22);
 }
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#0a1f16;color:var(--ink);font-size:14px;line-height:1.5}
+body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#060d22;color:var(--ink);font-size:14px;line-height:1.5}
 #phone{max-width:480px;margin:0 auto;min-height:100vh;background:linear-gradient(160deg,var(--bg1),var(--bg2));position:relative;overflow:hidden}
 .screen{padding:20px 18px 90px;min-height:100vh;animation:fade .3s ease}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
@@ -47,7 +47,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei
 .claim-pic .gpic{width:48px;height:48px;border-radius:12px}
 .rank .gpic{width:30px;height:30px;border-radius:8px}
 
-/* 夜景圣诞封面 */
+/* 元旦烟花夜景封面 */
 .hero-scene{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 14px 30px rgba(2,10,28,.5);border:2px solid rgba(255,255,255,.3);margin-bottom:12px;background:#0A1830}
 .hero-scene>svg{display:block;width:100%;height:auto}
 .hero-copy{position:absolute;left:0;right:0;top:0;text-align:center;padding:14px 12px 30px;pointer-events:none;background:linear-gradient(180deg,rgba(8,20,45,.9) 0%,rgba(8,20,45,.7) 56%,rgba(8,20,45,0) 100%)}
@@ -63,27 +63,41 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
 .tw{transform-box:fill-box;transform-origin:center;animation:twinkle 1.7s ease-in-out infinite}
 .bob{transform-box:fill-box;transform-origin:center;animation:bob 2.4s ease-in-out infinite}
-/* 轻晃树交互 + 趴睡胖橘猫 */
-@keyframes shakeTree{0%,100%{transform:rotate(0)}20%{transform:rotate(-1.6deg)}40%{transform:rotate(1.4deg)}60%{transform:rotate(-1deg)}80%{transform:rotate(.6deg)}}
+/* 烟花发射交互 + 趴睡胖橘猫 */
+@keyframes shakeTree{0%,100%{transform:translateY(0) scale(1)}18%{transform:translateY(6px) scale(.94)}40%{transform:translateY(-10px) scale(1.06)}65%{transform:translateY(2px) scale(.98)}85%{transform:translateY(-3px) scale(1.02)}}
 .shake-tree{transform-box:fill-box;transform-origin:center bottom;cursor:pointer;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .shake-tree.shaking{animation:shakeTree .62s ease-in-out}
 /* 摇树掉落礼物粒子 + 漂浮俏皮话 */
 .fx-layer{position:absolute;inset:0;pointer-events:none;overflow:visible;z-index:3}
-.drop-gift{position:absolute;top:24%;font-size:20px;opacity:0;animation:giftFall 1.5s cubic-bezier(.3,.05,.6,1) forwards;filter:drop-shadow(0 3px 4px rgba(0,0,0,.3))}
-@keyframes giftFall{0%{opacity:0;transform:translateY(-14px) rotate(-16deg) scale(.5)}14%{opacity:1}70%{opacity:1}100%{opacity:0;transform:translateY(150px) rotate(28deg) scale(1.05)}}
-.fx-word{position:absolute;left:50%;top:38%;transform:translateX(-50%);white-space:nowrap;background:rgba(8,22,48,.9);color:#FFE9A8;font-weight:800;font-size:13px;padding:6px 14px;border-radius:20px;border:1px solid rgba(255,225,160,.6);opacity:0;animation:fxWord 1.4s ease-out forwards;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.drop-gift{position:absolute;top:28%;font-size:20px;opacity:0;animation:giftFall 1.5s cubic-bezier(.3,.05,.6,1) forwards;filter:drop-shadow(0 3px 4px rgba(0,0,0,.3))}
+@keyframes giftFall{0%{opacity:0;transform:translateY(-14px) rotate(-16deg) scale(.5)}14%{opacity:1}70%{opacity:1}100%{opacity:0;transform:translateY(190px) rotate(28deg) scale(1.05)}}
+.fx-word{position:absolute;left:50%;top:56%;transform:translateX(-50%);white-space:nowrap;background:rgba(8,22,48,.9);color:#FFE9A8;font-weight:800;font-size:13px;padding:6px 14px;border-radius:20px;border:1px solid rgba(255,225,160,.6);opacity:0;animation:fxWord 1.4s ease-out forwards;box-shadow:0 6px 18px rgba(0,0,0,.35)}
 @keyframes fxWord{0%{opacity:0;transform:translate(-50%,8px) scale(.8)}18%{opacity:1;transform:translate(-50%,0) scale(1.05)}75%{opacity:1}100%{opacity:0;transform:translate(-50%,-26px) scale(1)}}
 @keyframes breathe{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.94)}}
 .cat-breathe{transform-box:fill-box;transform-origin:center bottom;animation:breathe 3.4s ease-in-out infinite}
 @keyframes tail{0%,100%{transform:rotate(0)}50%{transform:rotate(-6deg)}}
 .cat-tail{transform-box:fill-box;transform-origin:right bottom;animation:tail 4s ease-in-out infinite}
-/* 背景音乐开关（公版《平安夜》柔和合成，无版权） */
+/* 背景音乐开关（公版《友谊地久天长》柔和合成，无版权） */
 #musicBtn{position:fixed;right:max(14px,calc(50% - 226px));bottom:calc(72px + env(safe-area-inset-bottom));z-index:40;width:40px;height:40px;border-radius:50%;background:rgba(8,22,48,.85);border:1px solid rgba(255,225,160,.65);color:#FFD36E;font-size:19px;line-height:1;display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.4)}
 #musicBtn.playing{animation:musicPulse 1.6s ease-in-out infinite}
 @keyframes musicPulse{0%,100%{box-shadow:0 0 0 0 rgba(255,211,110,.45)}50%{box-shadow:0 0 0 7px rgba(255,211,110,0)}}
-/* 彩蛋：圣诞老人雪橇每18秒从左向右飘过夜空（驯鹿在前，飞行方向与造型一致） */
-@keyframes santaFly{0%{transform:translateX(-175px);opacity:0}4%{opacity:1}44%{transform:translateX(430px);opacity:1}48%,100%{transform:translateX(430px);opacity:0}}
-.santa-sleigh{animation:santaFly 18s linear infinite}
+
+/* ===== 元旦烟花：升空 → 炸开 → 2027 点亮 → 礼物掉落 ===== */
+.fw-layer{position:absolute;inset:0;pointer-events:none;overflow:visible;z-index:4}
+.fw-shell{position:absolute;left:var(--x);bottom:22%;width:5px;height:5px;border-radius:50%;background:#FFF6D0;box-shadow:0 0 9px 3px rgba(255,215,120,.9),0 0 18px 6px rgba(255,140,70,.45);opacity:0;animation:fwRise .46s cubic-bezier(.2,.75,.35,1) forwards}
+@keyframes fwRise{0%{opacity:1;transform:translate(0,0) scale(.7)}82%{opacity:1}100%{opacity:0;transform:translate(var(--sx),var(--sy)) scale(1.4)}}
+.fw-spark{position:absolute;left:var(--cx);top:var(--cy);width:7px;height:7px;border-radius:50%;background:var(--c);box-shadow:0 0 10px 3px var(--c);opacity:0;animation:fwBoom 1.2s cubic-bezier(.12,.72,.28,1) forwards}
+@keyframes fwBoom{0%{opacity:1;transform:translate(0,0) scale(1.25)}62%{opacity:1}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.15)}}
+.fw-ring{position:absolute;left:var(--cx);top:var(--cy);width:18px;height:18px;border:2.5px solid var(--c);border-radius:50%;opacity:0;animation:fwRing .75s ease-out forwards}
+@keyframes fwRing{0%{opacity:.85;transform:translate(-50%,-50%) scale(.25)}100%{opacity:0;transform:translate(-50%,-50%) scale(8)}}
+.fw-2027{position:absolute;left:0;right:0;top:28%;text-align:center;font-size:50px;font-weight:900;letter-spacing:3px;line-height:1.05;color:#FFE9A8;text-shadow:0 0 14px rgba(255,205,100,.85),0 4px 12px rgba(0,0,0,.6);pointer-events:none;opacity:.34;transform:scale(.94);z-index:5}
+.fw-2027 small{display:block;font-size:11px;font-weight:800;letter-spacing:5px;color:#FFD36E;margin-top:4px;opacity:.9}
+.fw-2027.boom{animation:fw2027 1.6s ease-out forwards}
+@keyframes fw2027{0%{opacity:.34;transform:scale(.94)}16%{opacity:1;transform:scale(1.18);text-shadow:0 0 36px rgba(255,235,160,1),0 0 72px rgba(255,150,70,.85)}46%{opacity:1;transform:scale(1.02)}100%{opacity:.55;transform:scale(1)}}
+/* 夜空常驻小烟花 */
+@keyframes ambPop{0%,100%{opacity:0;transform:scale(.2)}8%{opacity:1;transform:scale(1.05)}30%{opacity:.55;transform:scale(1.35)}38%,100%{opacity:0;transform:scale(1.5)}}
+.amb-fw{transform-box:fill-box;transform-origin:center;animation:ambPop 7s ease-out infinite}
+.amb-fw.a2{animation-delay:2.4s}.amb-fw.a3{animation-delay:4.7s}
 @keyframes zzz{0%{opacity:0;transform:translateY(4px)}35%{opacity:.95}100%{opacity:0;transform:translate(8px,-12px)}}
 .zzz{animation:zzz 3s ease-in-out infinite}.z1{animation-delay:0s}.z2{animation-delay:1s}.z3{animation-delay:2s}
 .shake-hint{display:table;margin:6px auto 0;background:rgba(8,22,48,.72);color:#D9E8FF;font-size:11px;font-weight:700;padding:5px 14px;border-radius:20px;border:1px solid rgba(180,215,255,.28);animation:bob 2.2s ease-in-out infinite;pointer-events:auto}
@@ -108,7 +122,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei
 .gh .badge{background:var(--gold);color:#5a3b00}
 
 /* tree board */
-.board{background:linear-gradient(180deg,#FFFDF7,#EAF6EE)}
+.board{background:linear-gradient(180deg,#FFFDF7,#EEF2FB)}
 .counter{font-size:34px;font-weight:900;color:var(--green);line-height:1}
 .counter small{font-size:14px;color:var(--mut);font-weight:600}
 .progress{height:10px;background:#E6EEE9;border-radius:10px;overflow:hidden;margin-top:10px}
@@ -183,7 +197,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei
 .tree-lure .tl-hot b{font-size:16px}
 .tree-lure .tl-sub{font-size:10px;color:var(--mut)}
 /* 长按蓄力环 + 真实礼物图掉落 + 抽奖结果 */
-.hold-ring{position:absolute;left:50%;top:44%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;pointer-events:none;opacity:0;transition:opacity .18s;z-index:4}
+.hold-ring{position:absolute;left:50%;top:66%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;pointer-events:none;opacity:0;transition:opacity .18s;z-index:6}
 .hold-ring.on{opacity:1}
 .hold-ring svg{width:100%;height:100%;display:block}
 .hold-ring circle{fill:none;stroke-width:6}
@@ -191,9 +205,9 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei
 .hold-ring .fg{stroke:#FFD36E;stroke-linecap:round;stroke-dasharray:202;stroke-dashoffset:202;transform:rotate(-90deg);transform-origin:center}
 .hold-ring.go .fg{animation:holdFill .7s linear forwards}
 @keyframes holdFill{to{stroke-dashoffset:0}}
-.drop-pic{position:absolute;top:16%;width:50px;height:50px;border-radius:12px;overflow:hidden;background:#fff;border:2px solid #FFD36E;box-shadow:0 6px 14px rgba(0,0,0,.35);opacity:0;animation:picFall 1.25s cubic-bezier(.3,.05,.6,1) forwards}
+.drop-pic{position:absolute;top:26%;width:50px;height:50px;border-radius:12px;overflow:hidden;background:#fff;border:2px solid #FFD36E;box-shadow:0 6px 14px rgba(0,0,0,.35);opacity:0;animation:picFall 1.3s cubic-bezier(.3,.05,.6,1) forwards}
 .drop-pic img{width:100%;height:100%;object-fit:cover;display:block}
-@keyframes picFall{0%{opacity:0;transform:translateY(-18px) rotate(-18deg) scale(.5)}12%{opacity:1}68%{opacity:1}100%{opacity:0;transform:translateY(190px) rotate(26deg) scale(1.12)}}
+@keyframes picFall{0%{opacity:0;transform:translateY(-18px) rotate(-18deg) scale(.5)}12%{opacity:1}68%{opacity:1}100%{opacity:0;transform:translateY(230px) rotate(26deg) scale(1.12)}}
 .shake-tip{font-size:11px;color:#8a5c00;font-weight:800;text-align:center;margin:6px 0 2px}
 .draw-gift{width:76px;height:76px;border-radius:16px;overflow:hidden;margin:0 auto 10px;border:2px solid var(--gold);box-shadow:0 6px 16px rgba(0,0,0,.18)}
 .draw-gift img{width:100%;height:100%;object-fit:cover}
@@ -243,7 +257,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei
 .combo-badge{position:absolute;left:50%;top:56%;transform:translate(-50%,-50%);z-index:5;pointer-events:none;font-weight:900;color:#FFD86B;font-size:30px;text-shadow:0 2px 12px rgba(0,0,0,.55),0 0 20px rgba(255,190,60,.8);opacity:0}
 .combo-badge.pop{animation:comboPop 1s ease-out forwards}
 @keyframes comboPop{0%{opacity:0;transform:translate(-50%,-50%) scale(.4) rotate(-12deg)}25%{opacity:1;transform:translate(-50%,-60%) scale(1.25) rotate(6deg)}60%{opacity:1;transform:translate(-50%,-64%) scale(1)}100%{opacity:0;transform:translate(-50%,-95%) scale(.9)}}
-.egg-word{position:absolute;left:50%;top:30%;transform:translateX(-50%);z-index:6;pointer-events:none;white-space:nowrap;background:linear-gradient(90deg,#FF6F91,#C62828);color:#fff;font-weight:800;font-size:13px;padding:7px 15px;border-radius:22px;box-shadow:0 4px 14px rgba(0,0,0,.3);opacity:0}
+.egg-word{position:absolute;left:50%;top:50%;transform:translateX(-50%);z-index:6;pointer-events:none;white-space:nowrap;background:linear-gradient(90deg,#FF6F91,#C62828);color:#fff;font-weight:800;font-size:13px;padding:7px 15px;border-radius:22px;box-shadow:0 4px 14px rgba(0,0,0,.3);opacity:0}
 .egg-word.show{animation:eggShow 1.6s ease-out forwards}
 @keyframes eggShow{0%{opacity:0;transform:translate(-50%,10px) scale(.8)}18%{opacity:1;transform:translate(-50%,0) scale(1.06)}72%{opacity:1}100%{opacity:0;transform:translate(-50%,-22px) scale(1)}}
 .shake-count{position:absolute;left:10px;top:10px;z-index:4;background:rgba(8,22,48,.62);color:#FFE9A8;font-size:10px;font-weight:800;padding:4px 9px;border-radius:14px}
@@ -295,7 +309,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei
   <div id="app"></div>
   <div id="nav" class="nav hidden"></div>
   <div id="toast" class="hidden"></div>
-  <div id="musicBtn" title="点击开启/关闭圣诞音乐" onclick="toggleMusic()">♪</div>
+  <div id="musicBtn" title="点击开启/关闭新年音乐" onclick="toggleMusic()">♪</div>
   <div id="overlay" class="overlay hidden"></div>
 </div>
 
@@ -319,7 +333,7 @@ const SCHOOL_AGENT={'悉尼大学':'狮子头', '新南威尔士大学':'狮子�
 function qrFor(school){return SCHOOL_QR[school]||ASSISTANT_QR}
 function agentOf(school){return SCHOOL_AGENT[school]||''}
 
-/* ===== 奖品档位（新机制）：按累计摇奖次数递进，每次摇必得对应档奖品，档内按概率抽；规则不展示给用户 ===== */
+/* ===== 奖品档位（新机制）：按累计放烟花次数递进，每次摇必得对应档奖品，档内按概率抽；规则不展示给用户 ===== */
 const TIERS=[
  {id:'common', name:'普通', emoji:'🎁', color:'#8D6E63', min:1, max:1, note:'首次必得以下任意奖品',
   items:[
@@ -366,7 +380,7 @@ const TIERS=[
 ];
 /* 展示用：扁平奖品图（摇树动画掉图用） */
 const GIFTS=TIERS.flatMap(t=>t.items);
-const SAVE='xmas_gift_rain_v6';
+const SAVE='newyear_fw_2027_v1';
 
 /* ===================== 状态 ===================== */
 const DEFAULT_NAME='你的袋鼠骑手正在吃你的外卖';
@@ -407,13 +421,13 @@ function addChop(key){
   if(S.helped.includes(key)){toast('这串口令已用过啦，换一串试试');return false}
   S.helped.push(key);S.draws=(S.draws||0)+1;
   save();render();
-  toast('口令有效，你多了 1 次摇奖机会！');
+  toast('口令有效，你多了 1 次放烟花机会！');
   return true;
 }
 function demoChop(){addChop()}
 function demoFill(n){
   for(let i=0;i<n;i++)S.helped.push('演示口令'+(S.helped.length+1));
-  S.draws=(S.draws||0)+n;save();render();toast('已模拟 +'+n+' 次摇奖机会');
+  S.draws=(S.draws||0)+n;save();render();toast('已模拟 +'+n+' 次放烟花机会');
 }
 function reset(){localStorage.removeItem(SAVE);localStorage.removeItem('used_invites');S=load();render();toast('已重置演示数据')}
 
@@ -449,12 +463,12 @@ function draw(){
     '<div style="margin:10px 0 4px">'+pic+'</div>'+
     '<div style="font-weight:800;font-size:15px;margin-bottom:4px">'+it.name+'</div>'+
     '<p class="muted small" style="margin:0 0 14px">奖品已放进「我的奖品」，可任选一件领取</p>'+
-    (more?'<button class="btn btn-primary" onclick="closeSheet();render();setTimeout(triggerDraw,150)">再摇一次（剩 '+S.draws+' 次）</button>':
-          '<button class="btn btn-gold" onclick="closeSheet();shareSheet()">扫码领口令 · 继续摇</button>')+
+    (more?'<button class="btn btn-primary" onclick="closeSheet();render();setTimeout(triggerDraw,150)">再放一发（剩 '+S.draws+' 次）</button>':
+          '<button class="btn btn-gold" onclick="closeSheet();shareSheet()">扫码领口令 · 继续放烟花</button>')+
     '<button class="btn btn-ghost" style="margin-top:8px" onclick="closeSheet();render()">收下啦</button></div>');
   setTimeout(function(){const st=document.querySelector('.draw-stage');if(st)st.classList.add('done')},620);
 }
-/* 长按/点击/滑动圣诞树触发抽奖（安卓兼容：点击可累积蓄力，系统打断不清零） */
+/* 长按/连点烟花发射筒触发抽奖（安卓兼容：点击可累积蓄力，系统打断不清零） */
 let _holdT=null,_holdStart=0,_shakingDraw=false,_combo=0,_lastShake=0;
 let _charge=0,_holdTick=null,_treeActive=false;
 const CHARGE_MAX=100,CHARGE_PER_TAP=34,HOLD_MS=650;
@@ -478,7 +492,7 @@ function addCharge(v){
   if(_charge>=CHARGE_MAX)chargeFull();
 }
 function treeHoldStart(e){
-  if(S.screen!=='game'){shakeTree(document.getElementById('xmasTree'));return}
+  if(S.screen!=='game'){shakeTree(document.getElementById('fireworkBtn'));return}
   if(_shakingDraw)return;
   _holdStart=Date.now();_treeActive=true;
   addCharge(CHARGE_PER_TAP); /* 点一下加一格，连点可蓄满 */
@@ -502,8 +516,8 @@ function treeHoldCancel(){
 function noChanceSheet(){
   sheet('<div class="center">'+
     '<div style="font-size:34px">🔑</div>'+
-    '<div class="h2" style="margin:6px 0 8px">找小助手领取圣诞口令摇奖品哦</div>'+
-    '<p class="muted small" style="margin:0 0 14px">首次免费已用完，拿口令解锁更多摇奖次数</p>'+
+    '<div class="h2" style="margin:6px 0 8px">找小助手领取元旦口令放烟花哦</div>'+
+    '<p class="muted small" style="margin:0 0 14px">首次免费已用完，拿口令解锁更多放烟花次数</p>'+
     '<button class="btn btn-primary" onclick="shareSheet()">去领口令</button>'+
     '<button class="btn btn-ghost" style="margin-top:8px" onclick="closeSheet()">关闭</button>'+
     '</div>');
@@ -515,19 +529,20 @@ function triggerDraw(){
   const now=Date.now();
   _combo=(now-(_lastShake||0)<1600)?Math.min((_combo||0)+1,9):1;
   _lastShake=now;
-  const tree=document.getElementById('xmasTree');
-  shakeTree(tree,true);
-  setTimeout(function(){draw();_shakingDraw=false;_charge=0;ringHide()},1080);
+  const btn=document.getElementById('fireworkBtn');
+  shakeTree(btn,false);
+  launchFirework();
+  setTimeout(function(){draw();_shakingDraw=false;_charge=0;ringHide()},1650);
 }
 /* 邀请码助力：必须输入小助手发放的数字口令，每串仅用一次 */
 function redeemInvite(){
   const inp=document.getElementById('inviteCode');
   const code=inp?inp.value.trim().toUpperCase():'';
   if(!code){toast('请输入口令');return}
-  /* 通用测试口令 OA2254：无限次，每次 +1 次摇奖机会，不记入已用 */
+  /* 通用测试口令 OA2254：无限次，每次 +1 次放烟花机会，不记入已用 */
   if(code.toUpperCase()==='OA2254'){
     addChop('OA2254-'+Date.now()+'-'+Math.floor(Math.random()*1000));
-    closeSheet();toast('通用测试口令有效！+1 次摇奖机会，可无限使用');
+    closeSheet();toast('通用测试口令有效！+1 次放烟花机会，可无限使用');
     return;
   }
   if(!/^[A-Z0-9]{4,16}$/.test(code)){toast('请输入 4-16 位字母或数字口令');return}
@@ -535,16 +550,16 @@ function redeemInvite(){
   if(used.includes(code)){toast('这串口令已被使用，换一串试试');return}
   used.push(code);localStorage.setItem('used_invites',JSON.stringify(used));
   addChop('口令'+code);
-  closeSheet();toast('口令有效！多了 1 次摇奖机会，点圣诞树开摇');
+  closeSheet();toast('口令有效！多了 1 次放烟花机会，点烟花筒放烟花');
 }
 function helpFriend(){redeemInvite()}
 /* 领口令弹窗：扫码加小助手领口令 */
 function shareSheet(){
-  sheet('<div class="h2">找小助手参与活动获取口令，摇大奖</div>'+
-    '<p class="muted small center" style="margin:6px 0 12px">首次免费摇，后续需找小助手参与活动获取摇奖口令</p>'+
+  sheet('<div class="h2">找小助手参与活动获取口令，赢 2027 大奖</div>'+
+    '<p class="muted small center" style="margin:6px 0 12px">首次免费放烟花，后续需找小助手参与活动获取口令</p>'+
     '<div class="qr-card"><img src="'+qrFor(S.school)+'" alt="小助手二维码"><div class="qr-tip">扫码添加狮子头领取口令<br><span class="tiny">如已添加则直接找狮子头参与活动领取</span></div></div>'+
     '<div class="field" style="margin-top:14px"><label>已有口令？输入解锁次数</label><input id="inviteCode" class="input" inputmode="text" placeholder="输入小助手给的口令（字母或数字）" maxlength="16"></div>'+
-    '<button class="btn btn-primary" onclick="redeemInvite()">输入口令，多摇几次</button>'+
+    '<button class="btn btn-primary" onclick="redeemInvite()">输入口令，多放几发</button>'+
     '<button class="btn btn-ghost" style="margin-top:8px" onclick="openSchoolSheet()">← 我不是这所学校 / 切换学校</button>'+
     '<button class="btn btn-ghost" style="margin-top:6px" onclick="closeSheet()">关闭</button>');
 }
@@ -552,7 +567,7 @@ function schoolName(){return S.school||'未选择院校'}
 function openSchoolSheet(){
   const cur=S.school;
   sheet('<div class="h2">你来自哪所学校？</div>'+
-    '<p class="muted small center" style="margin:6px 0 14px">仅限<b>澳新本地院校在校生</b>参与，选择对应院校后<b>首次摇奖免费</b></p>'+
+    '<p class="muted small center" style="margin:6px 0 14px">仅限<b>澳新本地院校在校生</b>参与，选择对应院校后<b>首次放烟花免费</b></p>'+
     '<div class="school-grid">'+SCHOOLS.map(n=>'<button class="school-btn '+(n===cur?'on':'')+'" onclick="pickSchool(\''+n+'\')">'+n+'</button>').join('')+'</div>'+
     '<button class="btn btn-ghost" style="margin-top:12px" onclick="closeSheet()">'+(cur?'取消':'稍后再选')+'</button>');
 }
@@ -579,7 +594,7 @@ function render(){navBar();const a=document.getElementById('app');
   bindTreeEvents();
   if(!S.school && !_schoolPrompted){_schoolPrompted=true;openSchoolSheet()}
 }
-/* 圣诞树长按/滑动事件（事件委托，render 重建后仍有效） */
+/* 烟花筒长按/连点事件（事件委托，render 重建后仍有效） */
 let _treeBound=false,_touchStartY=0;
 function bindTreeEvents(){
   if(_treeBound)return;_treeBound=true;
@@ -593,36 +608,39 @@ function bindTreeEvents(){
   });
   doc.addEventListener('pointerup',function(){treeHoldCancel()});
   doc.addEventListener('pointercancel',function(){treeHoldCancel()});
-  // 封面/帮助页的树（非游戏页）点一下=装饰摇树
+  // 封面/帮助页的发射筒（非游戏页）点一下=装饰烟花
   doc.addEventListener('click',function(e){
     const t=e.target.closest&&e.target.closest('.shake-tree');
     if(t&&S.screen!=='game'){shakeTree(t)}
   });
 }
-/* 竖版夏日圣诞场景：悉尼城市剪影背景 + 醒目的大圣诞树 + 很胖的橘猫，悉尼夏天不下雪 */
-/* 竖版夜景圣诞场景：悉尼夜空+亮灯城市剪影 + 醒目发光圣诞树 + 趴睡胖橘猫梦见礼物掉落 */
+/* 竖版元旦夜景烟花场景：悉尼夜空+亮灯城市剪影 + 2027 烟花发射筒 + 趴睡胖橘猫梦见烟花与礼物掉落 */
 function sceneSVG(){
-  // 满天气象星星（夏夜星空，无雪）
   const stars=[[26,44],[62,80],[96,34],[132,66],[170,42],[206,74],[240,40],[270,96],[338,50],[346,132],[38,140],[76,112],[116,122],[154,96],[198,132],[232,164],[264,124],[308,150],[22,200],[54,232],[334,206],[286,214],[120,180],[188,196]];
   let starSvg='';stars.forEach((p,i)=>{starSvg+='<circle class="tw" style="animation-delay:'+(i*0.17)+'s" cx="'+p[0]+'" cy="'+p[1]+'" r="'+(i%6===0?1.9:1.25)+'" fill="#EAF2FF" opacity=".92"/>';});
-  // 几颗十字大星
   const big=[[48,102],[222,54],[320,196]];
   big.forEach((p,i)=>{starSvg+='<path class="tw" style="animation-delay:'+(i*0.7)+'s" d="M'+p[0]+' '+(p[1]-6)+' L'+(p[0]+1.4)+' '+(p[1]-1.4)+' L'+(p[0]+6)+' '+p[1]+' L'+(p[0]+1.4)+' '+(p[1]+1.4)+' L'+p[0]+' '+(p[1]+6)+' L'+(p[0]-1.4)+' '+(p[1]+1.4)+' L'+(p[0]-6)+' '+p[1]+' L'+(p[0]-1.4)+' '+(p[1]-1.4)+' Z" fill="#FFF3C4"/>';});
-  // 树上的彩灯（夜里更亮，加光晕）
-  const lp=[[180,132],[150,168],[210,168],[130,208],[180,204],[230,208],[112,252],[150,248],[210,248],[248,252],[130,302],[180,296],[230,302],[180,330]];
-  const lc=['#FFD34E','#FF5A5A','#6FC8FF','#FFFFFF','#7FE0A0'];
-  let bulbs='';lp.forEach((p,i)=>{
-    bulbs+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="10" fill="'+lc[i%lc.length]+'" opacity=".16"/>';
-    bulbs+='<circle class="tw" style="animation-delay:'+(i*0.13)+'s" cx="'+p[0]+'" cy="'+p[1]+'" r="4.4" fill="'+lc[i%lc.length]+'" stroke="#FFF8E4" stroke-width="1"/>';
-  });
+  // 夜空常驻小烟花（3 束交替绽放）
+  function ambFW(cx,cy,color,cls){
+    let rays='';
+    for(let k=0;k<10;k++){
+      const a=k*Math.PI*2/10,r=15+(k%2)*6;
+      rays+='<line x1="'+cx+'" y1="'+cy+'" x2="'+(cx+Math.cos(a)*r).toFixed(1)+'" y2="'+(cy+Math.sin(a)*r).toFixed(1)+'" stroke="'+color+'" stroke-width="1.7" stroke-linecap="round"/>';
+      rays+='<circle cx="'+(cx+Math.cos(a)*(r+4)).toFixed(1)+'" cy="'+(cy+Math.sin(a)*(r+4)).toFixed(1)+'" r="1.8" fill="#FFF3C4"/>';
+    }
+    return '<g class="amb-fw '+cls+'">'+rays+'<circle cx="'+cx+'" cy="'+cy+'" r="3" fill="#FFF8D8"/></g>';
+  }
+  const ambSvg=ambFW(76,136,'#FFD36E','')+ambFW(278,160,'#FF8FB1','a2')+ambFW(210,80,'#8FE3FF','a3');
   return '<svg viewBox="0 0 360 460" width="100%" xmlns="http://www.w3.org/2000/svg">'+
   '<defs>'+
-    '<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#08152F"/><stop offset=".42" stop-color="#152C54"/><stop offset=".78" stop-color="#2A4C70"/><stop offset="1" stop-color="#3E6675"/></linearGradient>'+
+    '<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070F2B"/><stop offset=".42" stop-color="#182552"/><stop offset=".76" stop-color="#38366A"/><stop offset="1" stop-color="#59436C"/></linearGradient>'+
     '<radialGradient id="moonGlow"><stop offset="0" stop-color="#FFF3C4" stop-opacity=".5"/><stop offset="1" stop-color="#FFF3C4" stop-opacity="0"/></radialGradient>'+
-    '<radialGradient id="starGlow"><stop offset="0" stop-color="#FFF3B0" stop-opacity=".75"/><stop offset="1" stop-color="#FFF3B0" stop-opacity="0"/></radialGradient>'+
+    '<radialGradient id="starGlow"><stop offset="0" stop-color="#FFF3B0" stop-opacity=".85"/><stop offset="1" stop-color="#FFF3B0" stop-opacity="0"/></radialGradient>'+
+    '<linearGradient id="tubeGold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C62828"/><stop offset=".5" stop-color="#FF6B5B"/><stop offset="1" stop-color="#A51E2A"/></linearGradient>'+
+    '<linearGradient id="tubeBlue" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#244684"/><stop offset=".5" stop-color="#5C8DE8"/><stop offset="1" stop-color="#1A3264"/></linearGradient>'+
   '</defs>'+
   '<rect width="360" height="460" fill="url(#sky)"/>'+
-  starSvg+
+  starSvg+ambSvg+
   // 月亮 + 光晕
   '<circle cx="306" cy="76" r="52" fill="url(#moonGlow)"/>'+
   '<circle cx="306" cy="76" r="23" fill="#FFF6D8"/><circle cx="299" cy="69" r="4" fill="#EFE4BC" opacity=".7"/><circle cx="313" cy="84" r="3" fill="#EFE4BC" opacity=".6"/>'+
@@ -645,37 +663,34 @@ function sceneSVG(){
     '<rect x="330" y="362" width="3" height="4"/><rect x="339" y="368" width="3" height="4"/>'+
     '<circle cx="34" cy="350" r="1.6"/><circle cx="60" cy="344" r="1.6"/><circle cx="96" cy="350" r="1.6"/><circle cx="126" cy="348" r="1.6"/>'+
   '</g>'+
-  // 彩蛋：圣诞老人雪橇——绘制在树之前(图层低于树)，被树遮挡更自然；整体缩小到0.62
-  // 外层 g 纵向定位+缩放，内层 g 负责横向飞行动画
-  '<g transform="translate(0,118) scale(0.62)"><g class="santa-sleigh">'+
-    '<path d="M74 6 Q96 2 116 8" fill="none" stroke="#E6C98A" stroke-width="1.6"/>'+
-    '<g fill="#9C6B43"><ellipse cx="124" cy="6" rx="11" ry="6"/><circle cx="135" cy="1" r="4.4"/>'+
-      '<path d="M132 -3 l-2 -6 M137 -3 l3 -6" stroke="#9C6B43" stroke-width="2" fill="none" stroke-linecap="round"/>'+
-      '<ellipse cx="106" cy="8" rx="10" ry="5.5"/><circle cx="116" cy="4" r="4"/>'+
-      '<path d="M113 0 l-2 -5 M118 0 l2 -5" stroke="#9C6B43" stroke-width="1.8" fill="none" stroke-linecap="round"/>'+
-      '<rect x="120" y="10" width="2.4" height="7" rx="1"/><rect x="128" y="10" width="2.4" height="7" rx="1"/>'+
-      '<rect x="103" y="12" width="2.2" height="6" rx="1"/><rect x="110" y="12" width="2.2" height="6" rx="1"/></g>'+
-    '<circle cx="139" cy="1" r="2.6" fill="#FF5A5A"/><circle cx="120" cy="4" r="2.2" fill="#FF7A7A"/>'+
-    '<path d="M14 4 L62 4 Q70 4 68 12 L20 12 Q10 12 14 4 Z" fill="#C62828"/>'+
-    '<path d="M12 18 Q16 14 24 18 L70 18 Q76 18 72 22 L22 22 Q10 22 12 18 Z" fill="#8E1F1F"/>'+
-    '<line x1="24" y1="12" x2="22" y2="18" stroke="#FFD36E" stroke-width="2"/><line x1="58" y1="12" x2="60" y2="18" stroke="#FFD36E" stroke-width="2"/>'+
-    '<circle cx="40" cy="-4" r="7" fill="#FFE0B5"/>'+
-    '<path d="M33 -5 q7 -12 14 0 z" fill="#C62828"/><circle cx="47" cy="-15" r="3" fill="#FFF"/>'+
-    '<path d="M35 0 q5 7 10 0 z" fill="#F5F5F5"/>'+
-    '<rect x="34" y="2" width="12" height="9" rx="3" fill="#C62828"/>'+
-    '<ellipse cx="20" cy="2" rx="8" ry="7" fill="#7A5A42"/><rect x="16" y="-6" width="8" height="4" rx="2" fill="#5C4030"/>'+
-  '</g></g>'+
-  // 醒目的圣诞树（主角，夜色中发亮）
-  '<g class="shake-tree" id="xmasTree">'+
-  '<ellipse cx="180" cy="400" rx="102" ry="10" fill="#03121F" opacity=".45"/>'+
-  '<rect x="170" y="338" width="20" height="62" rx="3" fill="#7A5A42"/>'+
-  '<polygon points="180,108 138,182 222,182" fill="#2BB277"/>'+
-  '<polygon points="180,150 122,232 238,232" fill="#188456"/>'+
-  '<polygon points="180,194 106,288 254,288" fill="#0F6742"/>'+
-  '<polygon points="180,238 90,348 270,348" fill="#0A5234"/>'+
-  bulbs+
-  '<circle cx="180" cy="88" r="30" fill="url(#starGlow)"/>'+
-  '<path class="tw" d="M180 64 L184 80 L199 81 L188 91 L192 106 L180 97 L168 106 L172 91 L161 81 L176 80 Z" fill="#FFE680" stroke="#FFF8D8" stroke-width="1.4"/>'+
+  // 主角：三枚 2027 烟花发射筒（长按蓄力 / 连点即放烟花）
+  '<g class="shake-tree" id="fireworkBtn">'+
+  '<circle cx="180" cy="322" r="56" fill="url(#starGlow)" opacity=".5"/>'+
+  '<ellipse cx="180" cy="402" rx="106" ry="11" fill="#03121F" opacity=".45"/>'+
+  // 左筒
+  '<g transform="rotate(-13 148 372)">'+
+    '<rect x="136" y="326" width="24" height="68" rx="5" fill="url(#tubeBlue)" stroke="#FFD36E" stroke-width="1.8"/>'+
+    '<path d="M136 344 h24 M136 374 h24" stroke="#FFD36E" stroke-width="3"/>'+
+    '<ellipse cx="148" cy="326" rx="12" ry="4" fill="#1A2E5C" stroke="#FFD36E" stroke-width="1.5"/>'+
+    '<path d="M148 322 q6 -12 2 -20" fill="none" stroke="#FFD36E" stroke-width="1.8" stroke-linecap="round"/>'+
+    '<circle cx="150" cy="301" r="4" fill="#FFF3C4"/><circle cx="150" cy="301" r="8" fill="#FFD36E" opacity=".35"/>'+
+  '</g>'+
+  // 右筒
+  '<g transform="rotate(13 212 372)">'+
+    '<rect x="200" y="326" width="24" height="68" rx="5" fill="url(#tubeBlue)" stroke="#FFD36E" stroke-width="1.8"/>'+
+    '<path d="M200 344 h24 M200 374 h24" stroke="#FFD36E" stroke-width="3"/>'+
+    '<ellipse cx="212" cy="326" rx="12" ry="4" fill="#1A2E5C" stroke="#FFD36E" stroke-width="1.5"/>'+
+    '<path d="M212 322 q-6 -12 -2 -20" fill="none" stroke="#FFD36E" stroke-width="1.8" stroke-linecap="round"/>'+
+    '<circle cx="210" cy="301" r="4" fill="#FFF3C4"/><circle cx="210" cy="301" r="8" fill="#FFD36E" opacity=".35"/>'+
+  '</g>'+
+  // 中央主筒
+  '<rect x="162" y="312" width="36" height="82" rx="6" fill="url(#tubeGold)" stroke="#FFD36E" stroke-width="2.2"/>'+
+  '<path d="M162 330 h36 M162 384 h36" stroke="#FFD36E" stroke-width="3.4"/>'+
+  '<text x="180" y="368" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="16" fill="#FFF3C4" letter-spacing=".5">2027</text>'+
+  '<ellipse cx="180" cy="312" rx="18" ry="5" fill="#7A1720" stroke="#FFD36E" stroke-width="1.8"/>'+
+  '<path d="M180 306 q5 -16 0 -26" fill="none" stroke="#FFD36E" stroke-width="2.2" stroke-linecap="round"/>'+
+  '<circle cx="180" cy="278" r="5" fill="#FFF8D8"/><circle cx="180" cy="278" r="13" fill="#FFD36E" opacity=".45"/>'+
+  '<path class="tw" d="M180 258 L183 271 L196 272 L186 280 L189 293 L180 286 L171 293 L174 280 L164 272 L177 271 Z" fill="#FFE680" stroke="#FFF8D8" stroke-width="1.2"/>'+
   '</g>'+
   // 趴着睡觉的胖橘猫（树右下），呼吸起伏 + 尾巴慢摆
   '<g transform="translate(292,402)">'+
@@ -694,16 +709,16 @@ function sceneSVG(){
     '<path d="M-26 7 q-3 3 -6 1 M-26 7 q3 3 6 1" fill="none" stroke="#6E4212" stroke-width="1.3" stroke-linecap="round"/>'+
     '<ellipse cx="-14" cy="17" rx="12" ry="6" fill="#FFDDA5"/><ellipse cx="6" cy="19" rx="11" ry="5" fill="#FFDDA5"/>'+
   '</g></g>'+
-  // 梦境气泡：猫梦见礼物从圣诞树上掉下来
+  // 梦境气泡：猫梦见烟花绽放、礼物掉落
   '<g transform="translate(298,342)">'+
     '<g fill="#F5F9FF" opacity=".93" stroke="#CBDDF2" stroke-width="1.4">'+
       '<ellipse cx="0" cy="0" rx="30" ry="19"/><circle cx="-20" cy="-4" r="12"/><circle cx="0" cy="-12" r="15"/><circle cx="20" cy="-4" r="12"/>'+
     '</g>'+
     '<circle cx="-18" cy="22" r="5" fill="#F5F9FF" opacity=".93"/><circle cx="-24" cy="32" r="2.4" fill="#F5F9FF" opacity=".93"/>'+
-    '<polygon points="0,-13 -11,4 11,4" fill="#1E8A5A"/><polygon points="0,-5 -14,10 14,10" fill="#147247"/>'+
-    '<rect x="-2" y="10" width="4" height="4" fill="#7A5A42"/>'+
-    '<g class="bob"><rect x="-23" y="2" width="9" height="8" rx="1.5" fill="#E53935"/><rect x="-23" y="4" width="9" height="2" fill="#FFD54F"/></g>'+
-    '<g class="bob" style="animation-delay:.9s"><rect x="14" y="6" width="9" height="8" rx="1.5" fill="#1565C0"/><rect x="14" y="8" width="9" height="2" fill="#FFD54F"/></g>'+
+    '<g class="bob"><path d="M0 -14 L1.8 -8 L8 -7 L3 -3 L4.5 3 L0 -0.5 L-4.5 3 L-3 -3 L-8 -7 L-1.8 -8 Z" fill="#FFB300"/>'+
+      '<circle cx="-12" cy="-8" r="1.6" fill="#FF6F91"/><circle cx="12" cy="-8" r="1.6" fill="#5C8DE8"/><circle cx="-14" cy="3" r="1.6" fill="#FFD36E"/><circle cx="14" cy="3" r="1.6" fill="#FF6F91"/></g>'+
+    '<g class="bob" style="animation-delay:.9s"><rect x="-23" y="2" width="9" height="8" rx="1.5" fill="#E53935"/><rect x="-23" y="4" width="9" height="2" fill="#FFD54F"/></g>'+
+    '<g class="bob" style="animation-delay:.45s"><rect x="14" y="6" width="9" height="8" rx="1.5" fill="#1565C0"/><rect x="14" y="8" width="9" height="2" fill="#FFD54F"/></g>'+
   '</g>'+
   // Zzz 睡觉符号
   '<text class="zzz z1" x="336" y="316" fill="#FFF3C4" font-family="Arial,sans-serif" font-weight="800" font-size="11">z</text>'+
@@ -711,22 +726,37 @@ function sceneSVG(){
   '<text class="zzz z3" x="354" y="282" fill="#FFF3C4" font-family="Arial,sans-serif" font-weight="800" font-size="17">Z</text>'+
   '</svg>';
 }
-/* 点击树：晃动 + 掉礼物粒子 + 俏皮话 + 铃铛音，摇树有真实反馈 */
+/* 放烟花：升空 → 炸开 → 2027 点亮 → 掉礼物 + 俏皮话 + 烟花音效 */
 let sfxCtx=null;
-const HINT_WORDS=['叮！好运有动静～','摇一摇，福气到～','哇！树在晃！','再摇一下有惊喜','哗啦啦～接住好运','圣诞老人看着你呢','好运哗哗往下掉！','说不定下一下就额外掉落！','手气旺，惊喜自己掉','多摇几次攒名额','这一摇，有东西！','圣诞树都被你摇乐了'];
+const HINT_WORDS=['砰！2027 开窗啦～','烟花起，好运来～','哇！炸出好礼了','再放一发有惊喜','哗啦啦～接住好运','2027 头彩到！','好运哗哗往下掉！','说不定下一下就额外掉落！','手气旺，惊喜自己掉','多放几发攒名额','这一发，有东西！','烟花都为你亮了'];
 function playChime(){
   try{
     if(!sfxCtx)sfxCtx=new (window.AudioContext||window.webkitAudioContext)();
     if(sfxCtx.state==='suspended')sfxCtx.resume();
     const t=sfxCtx.currentTime;
-    [1318.5,1760,2093].forEach((f,i)=>{
-      const o=sfxCtx.createOscillator(),g=sfxCtx.createGain();
-      o.type='sine';o.frequency.value=f;
-      g.gain.setValueAtTime(0.0001,t+i*0.045);
-      g.gain.exponentialRampToValueAtTime(0.07,t+i*0.045+0.012);
-      g.gain.exponentialRampToValueAtTime(0.0001,t+i*0.045+0.42);
-      o.connect(g);g.connect(sfxCtx.destination);
-      o.start(t+i*0.045);o.stop(t+i*0.045+0.45);
+    // 升空 whoosh
+    const o=sfxCtx.createOscillator(),g=sfxCtx.createGain();
+    o.type='sine';o.frequency.setValueAtTime(220,t);o.frequency.exponentialRampToValueAtTime(880,t+0.42);
+    g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(0.05,t+0.08);g.gain.exponentialRampToValueAtTime(0.0001,t+0.44);
+    o.connect(g);g.connect(sfxCtx.destination);o.start(t);o.stop(t+0.46);
+    // 炸开噼啪声
+    const t2=t+0.46;
+    const buf=sfxCtx.createBuffer(1,Math.floor(sfxCtx.sampleRate*0.35),sfxCtx.sampleRate);
+    const ch=buf.getChannelData(0);
+    for(let i=0;i<ch.length;i++)ch[i]=(Math.random()*2-1)*Math.pow(1-i/ch.length,2.2);
+    const src=sfxCtx.createBufferSource();src.buffer=buf;
+    const flt=sfxCtx.createBiquadFilter();flt.type='lowpass';flt.frequency.setValueAtTime(2600,t2);flt.frequency.exponentialRampToValueAtTime(400,t2+0.34);
+    const ng=sfxCtx.createGain();ng.gain.setValueAtTime(0.16,t2);ng.gain.exponentialRampToValueAtTime(0.0001,t2+0.35);
+    src.connect(flt);flt.connect(ng);ng.connect(sfxCtx.destination);src.start(t2);
+    // 星光尾音
+    [1046.5,1318.5,1568].forEach((f,i)=>{
+      const o2=sfxCtx.createOscillator(),g2=sfxCtx.createGain();
+      o2.type='sine';o2.frequency.value=f;
+      g2.gain.setValueAtTime(0.0001,t2+i*0.05);
+      g2.gain.exponentialRampToValueAtTime(0.055,t2+i*0.05+0.015);
+      g2.gain.exponentialRampToValueAtTime(0.0001,t2+i*0.05+0.48);
+      o2.connect(g2);g2.connect(sfxCtx.destination);
+      o2.start(t2+i*0.05);o2.stop(t2+i*0.05+0.5);
     });
   }catch(e){}
 }
@@ -734,72 +764,106 @@ function shakeTree(el,giftMode){
   el=el||document.querySelector('.shake-tree');
   if(!el||el.classList.contains('shaking'))return;
   el.classList.remove('shaking');void el.offsetWidth;el.classList.add('shaking');
-  // 彩灯加亮：给整棵树临时提亮
   const svg=el.ownerSVGElement;
   if(svg){svg.style.filter='brightness(1.22) drop-shadow(0 0 10px rgba(255,220,140,.45))';setTimeout(()=>{svg.style.filter=''},620)}
-  // 掉落礼物粒子
-  const host=el.closest('.hero-scene')||el.closest('.shakewrap');
-  if(host){
-    let layer=host.querySelector('.fx-layer');
-    if(!layer){layer=document.createElement('div');layer.className='fx-layer';host.appendChild(layer)}
-    const emojis=['🎁','⭐','🧸','🎮','📷','💳','🛍️','🎀'];
-    const withGifts=giftMode===true;
-    const pics=GIFTS.filter(g=>g.img);
-    const n=withGifts?(3+Math.floor(Math.random()*2)):(4+Math.floor(Math.random()*3));
-    for(let i=0;i<n;i++){
-      const p=document.createElement('div');
-      if(withGifts&&pics.length){
-        const g=pics[Math.floor(Math.random()*pics.length)];
-        p.className='drop-pic';
-        p.innerHTML='<img src="'+g.img+'" alt="">';
-        p.style.left=(18+Math.random()*62)+'%';
-        p.style.top=(14+Math.random()*10)+'%';
-        p.style.animationDelay=(i*0.12)+'s';
-      }else{
-        p.className='drop-gift';
-        p.textContent=emojis[Math.floor(Math.random()*emojis.length)];
-        p.style.left=(26+Math.random()*48)+'%';
-        p.style.top=(20+Math.random()*10)+'%';
-        p.style.fontSize=(16+Math.random()*10)+'px';
-        p.style.animationDelay=(i*0.07)+'s';
-      }
-      layer.appendChild(p);
-      setTimeout(()=>p.remove(),1750+i*80);
-    }
-    const w=document.createElement('div');
-    w.className='fx-word';
-    w.textContent=HINT_WORDS[Math.floor(Math.random()*HINT_WORDS.length)];
-    layer.appendChild(w);
-    setTimeout(()=>w.remove(),1450);
-    // 游戏性：随机彩蛋事件（约22%概率），触发特别提示+加倍彩灯
-    if(Math.random()<0.22){
-      const eggs=['🎅 圣诞老人撒糖啦！','🐱 胖橘被摇醒！','🌟 幸运星砸中你！','🔔 金铃响·好运翻倍','🎁 隐藏彩蛋掉落！'];
-      const eg=document.createElement('div');eg.className='egg-word';
-      eg.textContent=eggs[Math.floor(Math.random()*eggs.length)];
-      layer.appendChild(eg);setTimeout(()=>eg.remove(),1700);
-      if(svg){svg.style.filter='brightness(1.4) drop-shadow(0 0 16px rgba(255,210,90,.75))';setTimeout(()=>{svg.style.filter=''},760)}
-    }
-    // 连击徽章：连续摇树累计
-    if(typeof _combo==='number'&&_combo>=2){
-      const cb=document.createElement('div');cb.className='combo-badge';
-      cb.textContent='连击 ×'+_combo;
-      host.appendChild(cb);void cb.offsetWidth;cb.classList.add('pop');
-      setTimeout(()=>cb.remove(),1050);
-    }
-  }
   playChime();
   if(navigator.vibrate)navigator.vibrate(18);
   setTimeout(()=>el.classList.remove('shaking'),650);
 }
-/* ===================== 圣诞背景音乐（公版《平安夜》Silent Night，Web Audio 柔和合成，可开关） ===================== */
+/* 烟花时间线：升空(0s) → 炸开+2027点亮(0.46s) → 礼物掉落(0.62s) */
+function launchFirework(){
+  const btn=document.getElementById('fireworkBtn');
+  const host=btn?btn.closest('.shakewrap'):null;
+  if(!host)return;
+  let layer=host.querySelector('.fw-layer');
+  if(!layer){layer=document.createElement('div');layer.className='fw-layer';host.appendChild(layer)}
+  let num=host.querySelector('.fw-2027');
+  if(!num){num=document.createElement('div');num.className='fw-2027';num.innerHTML='2027<small>HAPPY NEW YEAR</small>';host.appendChild(num)}
+  num.classList.remove('boom');void num.offsetWidth;
+  const shells=[
+    {x:'26%',sx:'-12px',sy:'-172px',cx:'26%',cy:'38%',c:'#FFD36E'},
+    {x:'50%',sx:'0px',sy:'-230px',cx:'50%',cy:'24%',c:'#FF8FB1'},
+    {x:'74%',sx:'12px',sy:'-172px',cx:'74%',cy:'38%',c:'#8FE3FF'}
+  ];
+  shells.forEach(function(s){
+    const sh=document.createElement('div');sh.className='fw-shell';
+    sh.style.setProperty('--x',s.x);sh.style.setProperty('--sx',s.sx);sh.style.setProperty('--sy',s.sy);
+    layer.appendChild(sh);setTimeout(()=>sh.remove(),600);
+  });
+  setTimeout(function(){
+    num.classList.add('boom');
+    shells.forEach(function(s){
+      const ring=document.createElement('div');ring.className='fw-ring';
+      ring.style.setProperty('--cx',s.cx);ring.style.setProperty('--cy',s.cy);ring.style.setProperty('--c',s.c);
+      layer.appendChild(ring);setTimeout(()=>ring.remove(),800);
+      const colors=[s.c,'#FFF3C4','#FFD36E','#FF6F91','#8FE3FF','#A8F0A0'];
+      for(let k=0;k<20;k++){
+        const a=(k/20)*Math.PI*2+(Math.random()-.5)*.25, r=40+Math.random()*52;
+        const sp=document.createElement('div');sp.className='fw-spark';
+        sp.style.setProperty('--cx',s.cx);sp.style.setProperty('--cy',s.cy);
+        sp.style.setProperty('--dx',(Math.cos(a)*r).toFixed(1)+'px');
+        sp.style.setProperty('--dy',(Math.sin(a)*r).toFixed(1)+'px');
+        sp.style.setProperty('--c',colors[k%colors.length]);
+        layer.appendChild(sp);setTimeout(()=>sp.remove(),1350);
+      }
+    });
+    // 彩蛋事件（约22%概率）
+    if(Math.random()<0.22){
+      const eggs=['🎆 2027 头彩炸出来啦！','🐱 胖橘被烟花惊醒！','🌟 幸运星砸中你！','🎊 新年彩蛋掉落！','🎁 隐藏好礼掉落！'];
+      const eg=document.createElement('div');eg.className='egg-word';
+      eg.textContent=eggs[Math.floor(Math.random()*eggs.length)];
+      host.appendChild(eg);setTimeout(()=>eg.remove(),1700);
+    }
+  },460);
+  setTimeout(function(){dropGifts(host,true)},620);
+}
+/* 烟花炸开后掉落礼物：真实奖品图 + 礼物表情 + 俏皮话 + 连击徽章 */
+function dropGifts(host,giftMode){
+  if(!host)return;
+  let layer=host.querySelector('.fx-layer');
+  if(!layer){layer=document.createElement('div');layer.className='fx-layer';host.appendChild(layer)}
+  const emojis=['🎁','⭐','🧸','🎮','📷','💳','🛍️','🎀'];
+  const withGifts=giftMode===true;
+  const pics=GIFTS.filter(g=>g.img);
+  const n=withGifts?(3+Math.floor(Math.random()*2)):(4+Math.floor(Math.random()*3));
+  for(let i=0;i<n;i++){
+    const p=document.createElement('div');
+    if(withGifts&&pics.length){
+      const g=pics[Math.floor(Math.random()*pics.length)];
+      p.className='drop-pic';
+      p.innerHTML='<img src="'+g.img+'" alt="">';
+      p.style.left=(18+Math.random()*62)+'%';
+      p.style.top=(0+Math.random()*6)+'%';
+      p.style.animationDelay=(i*0.12)+'s';
+    }else{
+      p.className='drop-gift';
+      p.textContent=emojis[Math.floor(Math.random()*emojis.length)];
+      p.style.left=(26+Math.random()*48)+'%';
+      p.style.top=(0+Math.random()*6)+'%';
+      p.style.fontSize=(16+Math.random()*10)+'px';
+      p.style.animationDelay=(i*0.07)+'s';
+    }
+    layer.appendChild(p);
+    setTimeout(()=>p.remove(),1750+i*80);
+  }
+  const w=document.createElement('div');
+  w.className='fx-word';
+  w.textContent=HINT_WORDS[Math.floor(Math.random()*HINT_WORDS.length)];
+  layer.appendChild(w);
+  setTimeout(()=>w.remove(),1450);
+  if(typeof _combo==='number'&&_combo>=2){
+    const cb=document.createElement('div');cb.className='combo-badge';
+    cb.textContent='连击 ×'+_combo;
+    host.appendChild(cb);void cb.offsetWidth;cb.classList.add('pop');
+    setTimeout(()=>cb.remove(),1050);
+  }
+}
+/* ===================== 元旦背景音乐（公版《友谊地久天长》Auld Lang Syne，Web Audio 柔和合成，可开关） ===================== */
 const MELODY=[
-  // Silent Night（平安夜，1818 年公版），3/4 拍舒缓，每项 [音名, 拍数]
-  ['C4',1],['C4',1],['G4',2],  ['A4',1],['A4',1],['G4',2],
-  ['F4',1],['F4',1],['E4',2],  ['D4',1],['D4',1],['C4',2],
-  ['G4',1],['G4',1],['E4',1],['E4',1],  ['D4',1],['D4',1],['C4',2],
-  ['G4',1],['G4',1],['E4',1],['E4',1],  ['D4',1],['D4',1],['C4',2],
-  ['C4',2],['C4',1],['D4',1],  ['E4',2],['E4',1],['C4',1],
-  ['D4',1],['D4',1],['G4',1],['G4',1],  ['C4',3]
+  // Auld Lang Syne（苏格兰民谣，公版），4/4 拍，每项 [音名, 拍数]
+  ['G4',1],['C5',1.5],['C5',.5],['C5',1],['E5',1],['D5',1.5],['C5',.5],['D5',1],['E5',1],
+  ['C5',1.5],['C5',.5],['E5',1],['G5',1],['A5',1.5],['G5',.5],['E5',1],['E5',1],
+  ['D5',1.5],['C5',.5],['D5',1],['E5',1],['C5',1.5],['C5',.5],['A4',1],['A4',1],['G4',1],['C5',3]
 ];
 const NOTE_FREQ={
   C4:261.63,D4:293.66,E4:329.63,F4:349.23,G4:392.00,A4:440.00,B4:493.88,
@@ -832,7 +896,7 @@ function playPad(freq,dur,when){
 }
 function scheduleMelody(){
   if(!musOn||!actx)return;
-  const beat=0.52; // 舒缓 3/4 拍
+  const beat=0.48; // 舒缓 4/4 拍
   if(!musFilter){
     musFilter=actx.createBiquadFilter();
     musFilter.type='lowpass';musFilter.frequency.value=2200;musFilter.connect(actx.destination);
@@ -858,7 +922,7 @@ function toggleMusic(){
       actx=new (window.AudioContext||window.webkitAudioContext)();
       musOn=true;musFilter=null;btn.classList.add('playing');btn.textContent='♫';
       if(actx.state==='suspended')actx.resume();
-      scheduleMelody();toast('轻柔圣诞音乐开启 ♫');
+      scheduleMelody();toast('轻柔新年音乐开启 ♫');
     }catch(e){toast('当前浏览器不支持音乐播放');musOn=false}
   }
 }
@@ -867,22 +931,22 @@ function gotCount(name){return (S.wins||[]).filter(function(w){return w.name===n
 function openWinsSheet(){
   const wins=S.wins||[];
   sheet('<button class="sheet-close" onclick="closeSheet()">×</button><div class="sheet-title">🎁 我的奖品 · 领取</div>'+
-    '<p class="muted small center" style="margin:2px 0 10px">已摇中 <b>'+wins.length+'</b> 件</p>'+
+    '<p class="muted small center" style="margin:2px 0 10px">已抽中 <b>'+wins.length+'</b> 件</p>'+
     '<div class="claim-note"><b>⚠️ 领奖须知</b> · 每轮最多可领取 1 个普通级礼品 + 1 个稀有及以上礼品</div>'+
-    '<div class="notice-box">💬 想拿更大的奖品？找小助手领口令，多摇几次解锁更高档好礼 ✨</div>'+
+    '<div class="notice-box">💬 想拿更大的奖品？找小助手领口令，多放几发解锁更高档好礼 ✨</div>'+
     giftListHTML(true)+
     '<button class="btn btn-ghost" style="margin-top:12px" onclick="closeSheet()">关闭</button>');
 }
 /* 领取确认：提醒找小助手加次数 */
 function claimGift(idx){
   const it=GIFTS[idx];if(!it)return;
-  const c=gotCount(it.name);if(c<1){toast('这件奖品还没摇到哦');return}
+  const c=gotCount(it.name);if(c<1){toast('这件奖品还没抽到哦');return}
   const pic=it.img?'<img class="gpic" style="width:56px;height:56px;border-radius:14px;margin:0 auto 8px" src="'+it.img+'" alt="">':
     '<div class="badge" style="margin:0 auto 10px;width:56px;height:56px;background:'+it.color+';font-size:18px;border-radius:14px">'+it.badge+'</div>';
   sheet('<button class="sheet-close" onclick="closeSheet()">×</button><div class="sheet-title">确认领取</div>'+
     '<div class="center">'+pic+'<div style="font-weight:800;font-size:15px;margin-bottom:4px">'+it.name+'</div>'+
-    '<p class="muted small" style="margin:0 0 12px">已摇中 '+c+' 次 · 领取后本轮进度将清零，重新开始摇树</p>'+
-    '<div class="notice-box">💡 想获得更大的奖品？找小助手领口令，多摇几次就能解锁更高档好礼，迪士尼门票在等你 🎁</div>'+
+    '<p class="muted small" style="margin:0 0 12px">已抽中 '+c+' 次 · 领取后本轮进度将清零，重新放烟花</p>'+
+    '<div class="notice-box">💡 想获得更大的奖品？找小助手领口令，多放几发就能解锁更高档好礼，迪士尼门票在等你 🎁</div>'+
     '<button class="btn btn-gold" style="margin-top:12px" onclick="doClaim('+idx+')">确认领取</button>'+
     '<button class="btn btn-ghost" style="margin-top:8px" onclick="openWinsSheet()">再想想</button></div>');
 }
@@ -897,8 +961,8 @@ function doClaim(idx){
   sheet('<div class="center">'+pic+
     '<div class="h2" style="margin-top:6px">🎉 领取成功</div>'+
     '<div style="font-weight:800;font-size:15px;margin:4px 0">'+it.name+'</div>'+
-    '<div class="notice-box">💬 找小助手领口令，多摇几次，更大的奖品等着你 ✨</div>'+
-    '<button class="btn btn-primary" style="margin-top:12px" onclick="closeSheet();render();window.scrollTo(0,0)">好的，重新开摇</button></div>');
+    '<div class="notice-box">💬 找小助手领口令，多放几发，更大的奖品等着你 ✨</div>'+
+    '<button class="btn btn-primary" style="margin-top:12px" onclick="closeSheet();render();window.scrollTo(0,0)">好的，重新放烟花</button></div>');
 }
 /* 全量奖品清单（图/名/是否获得），主页与领取弹窗共用 */
 function giftListHTML(withBtn){
@@ -925,42 +989,42 @@ function endDrawSheet(){
   const nextTier=TIERS.find(function(t){return t.min>done});
   if(!nextTier){
     sheet('<button class="sheet-close" onclick="closeSheet()">×</button><div class="sheet-title">👑 已解锁最高档</div>'+
-      '<div class="notice-box">你已经摇到最高档「'+top.emoji+' '+top.name+'」，找小助手登记领取你的奖品吧！</div>'+
+      '<div class="notice-box">你已经解锁最高档「'+top.emoji+' '+top.name+'」，找小助手登记领取你的奖品吧！</div>'+
       '<button class="btn btn-gold" onclick="openWinsSheet()">选择一个奖品带走</button>'+
-      '<button class="btn btn-ghost" style="margin-top:8px" onclick="closeSheet()">再摇一会</button>');
+      '<button class="btn btn-ghost" style="margin-top:8px" onclick="closeSheet()">再放一会</button>');
     return;
   }
   const need=nextTier.min-done;
   const curTier=tierOf(Math.max(1,done));
   const recent=done>0?('，最近拿到的是 '+curTier.emoji+' '+curTier.name+' 档'):'';
   const prizes=nextTier.items.map(function(it){return it.name+'（'+it.pct+'%）'}).join('、');
-  sheet('<button class="sheet-close" onclick="closeSheet()">×</button><div class="sheet-title">先别走，再摇 '+need+' 次有大事</div>'+
-    '<p class="muted small" style="margin:2px 0 10px">你已摇 <b>'+done+'</b> 次'+recent+'。再摇 <b>'+need+'</b> 次就能解锁 <b>'+nextTier.emoji+' '+nextTier.name+'</b> 档好礼，有机会获得：</p>'+
+  sheet('<button class="sheet-close" onclick="closeSheet()">×</button><div class="sheet-title">先别走，再放 '+need+' 次有大事</div>'+
+    '<p class="muted small" style="margin:2px 0 10px">你已放 <b>'+done+'</b> 次'+recent+'。再放 <b>'+need+'</b> 次就能解锁 <b>'+nextTier.emoji+' '+nextTier.name+'</b> 档好礼，有机会获得：</p>'+
     '<div class="notice-box">'+prizes+'</div>'+
-    '<button class="btn btn-gold" onclick="closeSheet();shareSheet()">找小助手领口令 · 继续摇</button>'+
+    '<button class="btn btn-gold" onclick="closeSheet();shareSheet()">找小助手领口令 · 继续放烟花</button>'+
     '<button class="btn btn-ghost" style="margin-top:8px" onclick="openWinsSheet()">仍然选择一个奖品带走</button>');
 }
-/* ===== 选择奖品领取：入口 → 继续摇/选择奖品 → 勾选 → 恭喜凭证 ===== */
+/* ===== 选择奖品领取：入口 → 继续放烟花/选择奖品 → 勾选 → 恭喜凭证 ===== */
 function claimEntrySheet(){
   const done=S.shakes||0;
   const nt=TIERS.find(function(t){return t.min>done});
-  const tip=nt?('再摇 <b>'+(nt.min-done)+'</b> 次就能获得 <b>'+nt.emoji+' '+nt.name+'级奖品</b>，要不要继续摇？'):'你已解锁全部档位，挑一件心仪的奖品带走吧 🎁';
+  const tip=nt?('再放 <b>'+(nt.min-done)+'</b> 次就能获得 <b>'+nt.emoji+' '+nt.name+'级奖品</b>，要不要继续放烟花？'):'你已解锁全部档位，挑一件心仪的奖品带走吧 🎁';
   sheet('<button class="sheet-close" onclick="closeSheet()">×</button><div class="sheet-title">🎁 选择奖品领取</div>'+
     '<p class="muted small center" style="margin:2px 0 12px">'+tip+'</p>'+
     '<div class="end-actions" style="margin-top:0">'+
-      '<button class="btn btn-gold" onclick="closeSheet();shareSheet()">继续摇奖</button>'+
+      '<button class="btn btn-gold" onclick="closeSheet();shareSheet()">继续放烟花</button>'+
       '<button class="btn btn-primary" onclick="openPickSheet()">选择奖品</button>'+
     '</div>');
 }
 function openPickSheet(){
   const wins=S.wins||[];
-  if(!wins.length){toast('还没有摇到奖品，先点圣诞树摇几下吧');return}
+  if(!wins.length){toast('还没有抽到奖品，先点烟花筒放一发吧');return}
   const list=wins.slice().reverse().map(function(w,ri){
     const i=wins.length-1-ri;
     const pic=w.img?'<img class="gpic" src="'+w.img+'" alt="">':'<div class="badge" style="background:'+w.color+'">'+w.badge+'</div>';
     return '<div class="pick-item" data-i="'+i+'" data-tier="'+w.tier+'" onclick="togglePick(this)">'+
       '<span class="pick-box"></span>'+pic+
-      '<div class="grow"><b style="font-size:12px">'+w.name+'</b><div class="tiny muted">'+w.emoji+' '+w.tierName+' · 第 '+w.n+' 次摇</div></div></div>';
+      '<div class="grow"><b style="font-size:12px">'+w.name+'</b><div class="tiny muted">'+w.emoji+' '+w.tierName+' · 第 '+w.n+' 发烟花</div></div></div>';
   }).join('');
   sheet('<button class="sheet-close" onclick="closeSheet()">×</button><div class="sheet-title">✅ 勾选要领取的奖品</div>'+
     '<p class="muted small center" style="margin:2px 0 10px">最多勾选 <b>1 个普通级</b> + <b>1 个稀有及以上</b> 礼品</p>'+
@@ -999,15 +1063,15 @@ function confirmPick(){
   }).join('');
   sheet('<div class="center">'+
     '<div style="font-size:34px">🎉</div>'+
-    '<div class="h2" style="margin:4px 0 8px">恭喜你在此次圣诞中获得</div>'+
+    '<div class="h2" style="margin:4px 0 8px">恭喜你在此次元旦烟花中获得</div>'+
     plist+
     '<div class="notice-box" style="text-align:left;margin-top:12px">📸 截图分享给小助手兑换奖品</div>'+
-    '<button class="btn btn-primary" style="margin-top:6px" onclick="restartRound()">好的，重新开摇</button>'+
+    '<button class="btn btn-primary" style="margin-top:6px" onclick="restartRound()">好的，重新放烟花</button>'+
     '</div>');
 }
 function restartRound(){
   const school=S.school, me=S.me;
-  /* 领奖后重新开摇：不再有免费次数，需口令；档位从稀有(shakes=1→下次第2次)开始 */
+  /* 领奖后重新放烟花：不再有免费次数，需口令；档位从稀有(shakes=1→下次第2次)开始 */
   S={screen:'game',me:me,school:school,shakes:1,draws:0,firstFreeUsed:true,helped:[],wins:[],code:makeCode()};
   save();closeSheet();render();window.scrollTo(0,0);
   noChanceSheet();
@@ -1018,23 +1082,23 @@ function rHome(a){
   const done=S.shakes||0;
   const draws=S.draws||0;
   var _nt=TIERS.find(function(t){return t.min>done});
-  var _nextHint=_nt?('再摇 <b>'+(_nt.min-done)+'</b> 次即可获得 '+_nt.emoji+' '+_nt.name+'级奖品'):'已解锁全部档位 · 找小助手登记领奖';
+  var _nextHint=_nt?('再放 <b>'+(_nt.min-done)+'</b> 发即可获得 '+_nt.emoji+' '+_nt.name+'级奖品'):'已解锁全部档位 · 找小助手登记领奖';
   const winList=wins.length?wins.slice().reverse().map(function(w){
     const pic=w.img?'<img class="gpic" src="'+w.img+'" alt="">':'<div class="badge" style="background:'+w.color+'">'+w.badge+'</div>';
-    return '<div class="rank">'+pic+'<div class="grow"><b style="font-size:12px">'+w.name+'</b><div class="tiny muted">'+w.emoji+' '+w.tierName+' · 第 '+w.n+' 次摇</div></div></div>';
-  }).join(''):'<div class="bag-empty" style="padding:18px 0">还没有摇到奖品，点圣诞树开摇吧 ✨</div>';
+    return '<div class="rank">'+pic+'<div class="grow"><b style="font-size:12px">'+w.name+'</b><div class="tiny muted">'+w.emoji+' '+w.tierName+' · 第 '+w.n+' 发烟花</div></div></div>';
+  }).join(''):'<div class="bag-empty" style="padding:18px 0">还没有抽到奖品，点烟花筒放烟花吧 ✨</div>';
   a.innerHTML='<div class="screen">'+
    '<div class="gh"><div class="badge">'+S.me.name.slice(0,1)+'</div><div class="grow" onclick="renameSheet()" style="cursor:pointer"><div style="font-weight:800">'+S.me.name+'</div><div class="tiny" style="opacity:.8">'+schoolName()+' · 点昵称可改</div></div><button class="school-chip" onclick="openSchoolSheet()">切换院校</button></div>'+
    '<div class="card board">'+
-   '<div class="shakewrap">'+sceneSVG()+'<div class="shake-count">🎄 已摇 '+done+' 次</div>'+'<div class="hold-ring" id="holdRing"><svg viewBox="0 0 76 76"><circle class="bg" cx="38" cy="38" r="32"/><circle class="fg" cx="38" cy="38" r="32"/></svg></div></div>'+
+   '<div class="shakewrap">'+sceneSVG()+'<div class="fw-2027">2027<small>HAPPY NEW YEAR</small></div><div class="shake-count">🎆 已放 '+done+' 发</div>'+'<div class="hold-ring" id="holdRing"><svg viewBox="0 0 76 76"><circle class="bg" cx="38" cy="38" r="32"/><circle class="fg" cx="38" cy="38" r="32"/></svg></div></div>'+
    '<div class="tree-lure">'+
-     '<div class="shake-tip">👇 长按蓄力 / 连续点击，摇出好礼</div>'+
-     '<div class="tl-hot">摇得越多，<b>惊喜越大</b> · 好礼随机掉落</div>'+
-     '<div class="tl-sub">剩余摇奖次数 '+draws+' · 用完扫码领口令继续摇 ✨</div>'+
+     '<div class="shake-tip">👇 长按蓄力 / 连续点击，炸出 2027 与好礼</div>'+
+     '<div class="tl-hot">放得越多，<b>惊喜越大</b> · 好礼随机掉落</div>'+
+     '<div class="tl-sub">剩余放烟花次数 '+draws+' · 用完扫码领口令继续放烟花 ✨</div>'+
    '</div>'+
-   '<div class="between"><div><div class="counter">'+done+'<small> 次</small></div><div class="small muted">'+_nextHint+'</div></div><div class="tiny muted" style="cursor:pointer" onclick="shakeTree()">👆 点树摇礼物</div></div>'+
+   '<div class="between"><div><div class="counter">'+done+'<small> 次</small></div><div class="small muted">'+_nextHint+'</div></div><div class="tiny muted" style="cursor:pointer" onclick="shakeTree()">👆 点烟花筒放烟花</div></div>'+
    '</div>'+
-   '<button class="btn '+(draws<1?'btn-gold':'btn-primary')+'" onclick="shareSheet()">'+(draws<1?'没次数啦？扫码领口令继续摇':'扫码领口令 · 换摇奖次数')+'</button>'+
+   '<button class="btn '+(draws<1?'btn-gold':'btn-primary')+'" onclick="shareSheet()">'+(draws<1?'没次数啦？扫码领口令继续放烟花':'扫码领口令 · 换放烟花次数')+'</button>'+
    '<div class="card" style="margin-top:14px"><div class="h2" style="margin-bottom:10px">🎁 我获得的奖品 <span class="pill pill-gold" style="font-size:10px">'+wins.length+' 件</span></div>'+
    '<div class="claim-note"><b>⚠️ 领奖须知</b> · 每轮最多可领取 1 个普通级礼品 + 1 个稀有及以上礼品</div>'+winList+'</div>'+
    '<button class="btn btn-gold" style="margin-top:10px;width:100%" onclick="claimEntrySheet()">🎁 选择奖品领取</button>'+
@@ -1042,9 +1106,9 @@ function rHome(a){
      ''+giftListHTML(false)+
    '</div>'+
    '<div class="card" style="margin-top:14px">'+
-     '<div class="h2" style="margin-bottom:10px">🏁 继续摇 · 或带走奖品</div>'+
+     '<div class="h2" style="margin-bottom:10px">🏁 继续放烟花 · 或带走奖品</div>'+
      '<div class="end-qr"><img src="'+qrFor(S.school)+'" alt="小助手二维码">'+
-       '<div class="eq-tip">扫码添加狮子头领取口令，<b>每串口令多摇 1 次</b><br>摇得越多，解锁越大的奖品档位<br><span class="tiny">如已添加则直接找狮子头参与活动领取</span></div></div>'+
+       '<div class="eq-tip">扫码添加狮子头领取口令，<b>每串口令多放 1 发烟花</b><br>放得越多，解锁越大的奖品档位<br><span class="tiny">如已添加则直接找狮子头参与活动领取</span></div></div>'+
      '<div class="end-actions">'+
        '<button class="btn btn-gold" onclick="shareSheet()">找小助手 · 换次数</button>'+
        '<button class="btn btn-ghost" onclick="endDrawSheet()">选奖品带走 · 下一轮</button>'+
